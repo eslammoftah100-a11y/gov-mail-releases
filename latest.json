@@ -1,0 +1,8 @@
+{
+  "version": "0.1.2",
+  "build": 19,
+  "apk": "https://github.com/eslammoftah100-a11y/gov-mail-releases/raw/main/Gov-Mail-v0.1.2-build19-all-phones.apk",
+  "sha256": "e408ea95ab5caae3cfd1ff9af2dc3c9bc4b7e88e034ca758698bc809ba6bd3ae",
+  "size": 62746380,
+  "notes": ["إصلاح رسالة «شهادة أمان الموقع غير مقبولة» عند الدخول."]
+}
