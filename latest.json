@@ -1,8 +1,15 @@
 {
-  "version": "0.1.2",
-  "build": 19,
-  "apk": "https://github.com/eslammoftah100-a11y/gov-mail-releases/raw/main/Gov-Mail-v0.1.2-build19-all-phones.apk",
-  "sha256": "e408ea95ab5caae3cfd1ff9af2dc3c9bc4b7e88e034ca758698bc809ba6bd3ae",
-  "size": 62746380,
-  "notes": ["إصلاح رسالة «شهادة أمان الموقع غير مقبولة» عند الدخول."]
+  "version": "0.1.3",
+  "build": 23,
+  "apk": "https://github.com/eslammoftah100-a11y/gov-mail-releases/raw/main/Gov-Mail-v0.1.3-build23-all-phones.apk",
+  "sha256": "d2ad4ee96a53e1009b8a36fc5eeb1b3c8648bdca9cd351009e8dc96596593164",
+  "size": 65947408,
+  "notes": [
+    "إرفاق صورة من الكاميرا أو المعرض، أو أي ملف، مع الرسالة الجديدة والرد.",
+    "قائمة «المجلدات» من حسابك، ومجلداتك الإضافية في الأسفل.",
+    "إشعار أسرع: فحص الوارد كل دقيقتين.",
+    "بقاء الدخول مدة أطول وتجديد الجلسة تلقائياً ما دام الخادم يسمح.",
+    "تكبير الخط وتصغيره، وزر النهاري والليلي.",
+    "عن التطبيق، دليل الاستخدام، التحديثات، وما الجديد."
+  ]
 }
